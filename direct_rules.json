@@ -2,6 +2,17 @@
   "version": 5,
   "rules": [
     {
+      "domain_keyword": [
+        "cnki.net",
+        "deepdyve",
+        "els-cdn",
+        "elsevier",
+        "pkulaw",
+        "readcube",
+        "sciencedirect",
+        "wanfangdata",
+        "westlawchina"
+      ],
       "domain_suffix": [
         "10.in-addr.arpa",
         "10010.com",
@@ -503,6 +514,7 @@
         "gitee.io",
         "godic.net",
         "goofish.com",
+        "goproxy.cn",
         "gorouter.info",
         "gotokeep.com",
         "gov.cn",
@@ -983,6 +995,7 @@
         "sequoia.apple.com",
         "sevencdn.com",
         "sh-pod2-smp-device.apple.com",
+        "shangri-la.com",
         "sharepoint.cn",
         "shazam-insights.cdn-apple.com",
         "shifen.com",
@@ -1251,6 +1264,7 @@
         "b23.tv",
         "captive.apple.com",
         "cdnstatic.tencentcs.com",
+        "challenges.cloudflare-cn.com",
         "cn.download.nvidia.com",
         "comet.jianguoyun.com",
         "config.ubnt.com",
@@ -1298,17 +1312,6 @@
         "www.intel.cn",
         "www.layuicdn.com",
         "www.viayoo.com"
-      ],
-      "domain_keyword": [
-        "cnki.net",
-        "deepdyve",
-        "els-cdn",
-        "elsevier",
-        "pkulaw",
-        "readcube",
-        "sciencedirect",
-        "wanfangdata",
-        "westlawchina"
       ]
     }
   ]
