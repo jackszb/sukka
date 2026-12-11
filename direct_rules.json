@@ -2,6 +2,17 @@
   "version": 5,
   "rules": [
     {
+      "domain_keyword": [
+        "cnki.net",
+        "deepdyve",
+        "els-cdn",
+        "elsevier",
+        "pkulaw",
+        "readcube",
+        "sciencedirect",
+        "wanfangdata",
+        "westlawchina"
+      ],
       "domain": [
         "acg.tv",
         "ali-safety-video.acfun.cn",
@@ -406,7 +417,6 @@
         "coding.me",
         "coding.net",
         "collaborate.download.prss.microsoft.com",
-        "collaborateppe.download.prss.microsoft.com",
         "collegeboard.org",
         "coloros.com",
         "com.cn",
@@ -854,7 +864,6 @@
         "mpnbenefitsrtl.download.prss.microsoft.com",
         "mpnbenefitsrtluat.download.prss.microsoft.com",
         "mrw.so",
-        "msdn.download.prss.microsoft.com",
         "msdprod-ad.download.prss.microsoft.com",
         "msg.vg",
         "msproduct.download.prss.microsoft.com",
@@ -1104,7 +1113,6 @@
         "suning.com",
         "support-china.apple-support.akadns.net",
         "support.apple.com",
-        "surface.download.prss.microsoft.com",
         "surface.downloads.prss.microsoft.com",
         "swallow-apple-com.v.aaplimg.com",
         "swallow.apple.com",
@@ -1301,17 +1309,6 @@
         "zuimeitianqi.com",
         "zuoyebang.com",
         "zybang.com"
-      ],
-      "domain_keyword": [
-        "cnki.net",
-        "deepdyve",
-        "els-cdn",
-        "elsevier",
-        "pkulaw",
-        "readcube",
-        "sciencedirect",
-        "wanfangdata",
-        "westlawchina"
       ]
     }
   ]
