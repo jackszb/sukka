@@ -2,17 +2,6 @@
   "version": 5,
   "rules": [
     {
-      "domain_keyword": [
-        "cnki.net",
-        "deepdyve",
-        "els-cdn",
-        "elsevier",
-        "pkulaw",
-        "readcube",
-        "sciencedirect",
-        "wanfangdata",
-        "westlawchina"
-      ],
       "domain": [
         "acg.tv",
         "ali-safety-video.acfun.cn",
@@ -74,6 +63,17 @@
         "www.intel.cn",
         "www.layuicdn.com",
         "www.viayoo.com"
+      ],
+      "domain_keyword": [
+        "cnki.net",
+        "deepdyve",
+        "els-cdn",
+        "elsevier",
+        "pkulaw",
+        "readcube",
+        "sciencedirect",
+        "wanfangdata",
+        "westlawchina"
       ],
       "domain_suffix": [
         "10.in-addr.arpa",
@@ -159,6 +159,8 @@
         "6600.org",
         "66law.cn",
         "71.am.com",
+        "71edge.com",
+        "71edge.net",
         "7766.org",
         "8686c.com",
         "88.com",
@@ -1242,6 +1244,7 @@
         "www.apple.com",
         "www.apple.com.edgekey.net",
         "www.apple.com.edgekey.net.globalredir.akadns.net",
+        "wxlivecdn.com",
         "x3322.net",
         "xhscdn.com",
         "xiachufang.com",
