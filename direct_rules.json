@@ -5,6 +5,7 @@
       "domain": [
         "acg.tv",
         "ali-safety-video.acfun.cn",
+        "api.deepseek.com",
         "api.smoot.apple.cn",
         "app.jianguoyun.com",
         "app.viayoo.com",
@@ -66,6 +67,17 @@
         "www.intel.cn",
         "www.layuicdn.com",
         "www.viayoo.com"
+      ],
+      "domain_keyword": [
+        "cnki.net",
+        "deepdyve",
+        "els-cdn",
+        "elsevier",
+        "pkulaw",
+        "readcube",
+        "sciencedirect",
+        "wanfangdata",
+        "westlawchina"
       ],
       "domain_suffix": [
         "10.in-addr.arpa",
@@ -663,6 +675,7 @@
         "huawei.com",
         "huaweimobilewifi.com",
         "huaweistatic.com",
+        "huazhu.com",
         "hudbt.hust.edu.cn",
         "huolala.cn",
         "huoshan.com",
@@ -675,10 +688,12 @@
         "hwccpc.cn",
         "hwccpc.com",
         "hwht.com",
+        "hworld.com",
         "hwtrip.com",
         "hwwt8.com",
         "hycdn.cn",
         "hycdn.com",
+        "hypergryph.com",
         "i4.cn",
         "iadsdk.apple.com",
         "ialicdn.com",
@@ -1066,6 +1081,7 @@
         "seed.siri.apple.com",
         "segmentfault.com",
         "sequoia.apple.com",
+        "servicewechat.com",
         "sevencdn.com",
         "sh-pod2-smp-device.apple.com",
         "shangri-la.com",
@@ -1325,17 +1341,6 @@
         "zuimeitianqi.com",
         "zuoyebang.com",
         "zybang.com"
-      ],
-      "domain_keyword": [
-        "cnki.net",
-        "deepdyve",
-        "els-cdn",
-        "elsevier",
-        "pkulaw",
-        "readcube",
-        "sciencedirect",
-        "wanfangdata",
-        "westlawchina"
       ]
     }
   ]

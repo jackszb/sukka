@@ -1,5 +1,6 @@
 DOMAIN,acg.tv
 DOMAIN,ali-safety-video.acfun.cn
+DOMAIN,api.deepseek.com
 DOMAIN,api.smoot.apple.cn
 DOMAIN,app.jianguoyun.com
 DOMAIN,app.viayoo.com
@@ -657,6 +658,7 @@ DOMAIN-SUFFIX,huawei.cn
 DOMAIN-SUFFIX,huawei.com
 DOMAIN-SUFFIX,huaweimobilewifi.com
 DOMAIN-SUFFIX,huaweistatic.com
+DOMAIN-SUFFIX,huazhu.com
 DOMAIN-SUFFIX,hudbt.hust.edu.cn
 DOMAIN-SUFFIX,huolala.cn
 DOMAIN-SUFFIX,huoshan.com
@@ -669,10 +671,12 @@ DOMAIN-SUFFIX,huya.com
 DOMAIN-SUFFIX,hwccpc.cn
 DOMAIN-SUFFIX,hwccpc.com
 DOMAIN-SUFFIX,hwht.com
+DOMAIN-SUFFIX,hworld.com
 DOMAIN-SUFFIX,hwtrip.com
 DOMAIN-SUFFIX,hwwt8.com
 DOMAIN-SUFFIX,hycdn.cn
 DOMAIN-SUFFIX,hycdn.com
+DOMAIN-SUFFIX,hypergryph.com
 DOMAIN-SUFFIX,i4.cn
 DOMAIN-SUFFIX,iadsdk.apple.com
 DOMAIN-SUFFIX,ialicdn.com
@@ -1060,6 +1064,7 @@ DOMAIN-SUFFIX,seed-swallow.siri.apple.com
 DOMAIN-SUFFIX,seed.siri.apple.com
 DOMAIN-SUFFIX,segmentfault.com
 DOMAIN-SUFFIX,sequoia.apple.com
+DOMAIN-SUFFIX,servicewechat.com
 DOMAIN-SUFFIX,sevencdn.com
 DOMAIN-SUFFIX,sh-pod2-smp-device.apple.com
 DOMAIN-SUFFIX,shangri-la.com
